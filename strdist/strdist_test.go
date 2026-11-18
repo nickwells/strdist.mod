@@ -5,7 +5,7 @@ import (
 	"testing"
 
 	"github.com/nickwells/strdist.mod/v2/strdist"
-	"github.com/nickwells/testhelper.mod/v2/testhelper"
+	"github.com/nickwells/testhelper.mod/v3/testhelper"
 )
 
 func TestStrDistToString(t *testing.T) {

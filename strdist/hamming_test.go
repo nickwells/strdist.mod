@@ -5,7 +5,7 @@ import (
 	"testing"
 
 	"github.com/nickwells/strdist.mod/v2/strdist"
-	"github.com/nickwells/testhelper.mod/v2/testhelper"
+	"github.com/nickwells/testhelper.mod/v3/testhelper"
 )
 
 // TestHamming ...
@@ -166,11 +166,11 @@ func TestHammingFinder(t *testing.T) {
 			continue
 		}
 
-		finderChecker(t, tc.IDStr(), "no case change",
+		finderChecker(t, tc.IDStr()+" no case change",
 			tc.target, tc.pop, f, tc.expStringsNoChange)
-		finderChecker(t, tc.IDStr(), "flattened case",
+		finderChecker(t, tc.IDStr()+" flattened case",
 			tc.target, tc.pop, flatCaseFinder, tc.expStringsFlatCase)
-		finderCheckerMaxN(t, tc.IDStr(), "flattened case",
+		finderCheckerMaxN(t, tc.IDStr()+" flattened case",
 			tc.target, tc.pop, tc.maxResults,
 			flatCaseFinder, tc.expNStringsFlatCase)
 	}
