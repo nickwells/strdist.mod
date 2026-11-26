@@ -1,8 +1,8 @@
 module github.com/nickwells/strdist.mod/v2
 
 require (
-	github.com/nickwells/english.mod v1.2.12
-	github.com/nickwells/mathutil.mod/v2 v2.5.14
+	github.com/nickwells/english.mod v1.2.14
+	github.com/nickwells/mathutil.mod/v2 v2.5.15
 	github.com/nickwells/testhelper.mod/v3 v3.0.0
 )
 
